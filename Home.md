@@ -5,20 +5,20 @@
 2. Create a Slack App popup will appear. Input app name, select the development workspace, and then click Create App.<br>
 ![2](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/2.png)
 3. Select the Incoming Webhooks to add functionality of external source via post message which can be requested using a bash script.<br>
-![3](img/3.png)
+![3](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/3.png)
 4. Click on Activate Incoming Webhooks.<br>
-![4](img/4.png)
+![4](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/4.png)
 5. Scroll down and look for the Add New Webhook to Workspace button.<br>
-![5](img/5.png)
+![5](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/5.png)
 6. Select on where will we post our message be. In this case, we will post it in #general.<br>
-![6](img/6.png)
+![6](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/6.png)
 7. We will retrieve a sample curl POST request.<br>
-![7](img/7.png)
+![7](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/7.png)
 8. To test, copy the command to a Linux terminal.<br>
 ```
 $ curl -X POST -H 'Content-type: application/json' --data '{"text":"Hello, World!"}' <Input your Webhook here>
 ```
-![8](img/8.png)
+![8](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/8.png)
 
 ### Bash Script Preparation
 
@@ -59,14 +59,14 @@ curl -X POST -H 'Content-type: application/json' --data "$payload"  <Insert Webh
 ### Zabbix Frontend Preparation
 
 1. Go to the Zabbix Dashboard, navigate to Administration → Media Types, and click on Create media type.<br>
-![9](img/9.png)
+![9](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/9.png)
 2. Input media name, select type as script, input script name and script parameters.<br>
-![10](img/10.png)
+![10](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/10.png)
 3. Navigate to Administration → Users, and click on one of the users that we want to modify its media. In this case, we will be using Admin.<br>
-![11](img/11.png)
+![11](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/11.png)
 4. Go to Media tab, and add a media.<br>
-![12](img/12.png)
+![12](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/12.png)
 5. Select type Slack and input the Slack ID we would like to mention<br>
-![13](img/13.png)
+![13](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/13.png)
 6. Check on the Slack Notification<br>
-![14](img/14.png)
+![14](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/14.png)
