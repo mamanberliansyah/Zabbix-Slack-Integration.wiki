@@ -7,7 +7,7 @@
 3. Select the Incoming Webhooks to add functionality of external source via post message which can be requested using a bash script.<br>
 ![3](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/3.png)
 4. Click on Activate Incoming Webhooks.<br>
-![4](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/4.png)
+![4](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/2.png)
 5. Scroll down and look for the Add New Webhook to Workspace button.<br>
 ![5](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/5.png)
 6. Select on where will we post our message be. In this case, we will post it in #general.<br>
