@@ -1,9 +1,9 @@
 ## Installation Steps
 
 1. Go to https://api.slack.com and click on Start Building button to build a new app.<br>
-![1](img/1.png)
+![1](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/1.png)
 2. Create a Slack App popup will appear. Input app name, select the development workspace, and then click Create App.<br>
-![2](img/2.png)
+![2](https://github.com/mamanberliansyah/Zabbix-Slack-Integration/raw/master/img/2.png)
 3. Select the Incoming Webhooks to add functionality of external source via post message which can be requested using a bash script.<br>
 ![3](img/3.png)
 4. Click on Activate Incoming Webhooks.<br>
